@@ -36,11 +36,11 @@ We asked which of goods exports, gaming service exports, and visitor arrivals sh
 
 The correlation between goods exports and the residential property price index was **+0.652 in log levels** and **−0.007 after first differencing the logged series**. The positive relationship in levels did not persist in quarterly changes.
 
-![Correlation and scatter plot panels comparing trade and residential property price relationships in log levels and quarterly log changes](https://raw.githubusercontent.com/muhanx8-max/cisc7204-semester-project/bea5b50aed43b96b4f04388104b2cd54a80ca643/outputs/figures/core_02_levels_vs_changes.png)
+![Correlation and scatter plot panels comparing trade and residential property price relationships in log levels and quarterly log changes](images/macao_levels_vs_changes.png)
 
 On the 14-quarter holdout, the selected AR(1) model had an **RMSE of 2.336**, compared with **2.589** for the zero-growth baseline. Test R² was **−0.559** relative to the observed test-period mean. The observational data support descriptive associations, and some historical DSEC revision vintages remain unresolved.
 
-![Chronological holdout predictions and model error comparison for residential property price changes](https://raw.githubusercontent.com/muhanx8-max/cisc7204-semester-project/bea5b50aed43b96b4f04388104b2cd54a80ca643/outputs/figures/core_06_temporal_evaluation.png)
+![Chronological holdout predictions and model error comparison for residential property price changes](images/macao_temporal_holdout.png)
 
 ### Project files
 
@@ -84,19 +84,19 @@ Three visualization techniques were used:
 
 **1. Dot Density Map**
 
-![Poaching Dot Density Map](https://raw.githubusercontent.com/muhanx8-max/data-science-project/main/images/poaching_dot_density.png)
+![Poaching Dot Density Map](images/poaching_dot_density.png)
 
 This visualization shows the locations of recorded incidents and illustrates their uneven geographical distribution.
 
 **2. Spatial Histogram Map**
 
-![Poaching Histogram Map](https://raw.githubusercontent.com/muhanx8-max/data-science-project/main/images/poaching_histogram.png)
+![Poaching Histogram Map](images/poaching_histogram.png)
 
 The histogram helps identify geographical areas containing relatively high concentrations of recorded incidents.
 
 **3. Voronoi Visualization**
 
-![Poaching Voronoi Map](https://raw.githubusercontent.com/muhanx8-max/data-science-project/main/images/poaching_voronoi.png)
+![Poaching Voronoi Map](images/poaching_voronoi.png)
 
 The Voronoi visualization highlights spatial proximity relationships between the recorded locations.
 
