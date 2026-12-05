@@ -14,9 +14,9 @@ My goal is to improve my ability to transform raw data into meaningful and under
 
 - **Programming:** Python
 - **Data Analysis:** Pandas, NumPy
-- **Data Visualization:** Matplotlib, Geoplotlib
+- **Data Visualization:** Matplotlib, Seaborn, Plotly, Geoplotlib
 - **Development Tools:** Jupyter Notebook, GitHub
-- **Techniques:** Data preprocessing, exploratory data analysis, geospatial visualization
+- **Techniques:** Data preprocessing, exploratory analysis, geospatial visualization, time-series analysis, model evaluation
 
 ---
 
@@ -24,22 +24,36 @@ My goal is to improve my ability to transform raw data into meaningful and under
 
 **CISC7204 Class C · Team 02 · Completed semester study**
 
-We asked whether goods trade, gaming service exports, or visitor arrivals showed more stable associations with residential property prices in Macao. The study used 62 calendar quarters from 2011Q1 to 2026Q2. Macao Statistics and Census Service (DSEC) releases supplied the quarterly inputs. World Bank World Development Indicators provided annual background context.
+We asked which of goods exports, gaming service exports, and visitor arrivals showed the most stable associations with Macao's residential property prices. The primary sample covers 62 quarters from 2011Q1 to 2026Q2. Macao Statistics and Census Service (DSEC) releases supplied the quarterly inputs. World Bank World Development Indicators provided annual background context.
 
-**My role as Project Analyst.** I helped check the quarterly data alignment, compare correlations in levels and changes, and interpret stationarity tests, lead and lag correlations, and regression results. The notebook documents the transformations and the timing used for these comparisons.
+### My contribution as Project Analyst
 
-The goods exports and residential property price index correlation was **+0.652 in log levels** and **−0.007 after first differencing the logged series**. The strong association in levels did not carry over to quarterly changes. The sample is observational, and some historical DSEC revision vintages are unresolved.
+- **Research scope and data preparation.** I helped refine the research question and select indicators. I reviewed and documented sources, prepared the data, checked the quarterly alignment, and explored the distributions and trends.
+- **Statistical analysis.** I compared associations in levels and quarterly changes, interpreted stationarity checks, and contributed to the cross-correlation and regression analyses. I helped explain how the findings changed with the transformation and study period.
+- **Team handoff.** I shared cleaned datasets, result tables, and notebook outputs and helped integrate the analysis into the team report and presentation.
 
-![Correlation and scatter plot panels comparing trade and residential property price relationships in log levels and quarterly log changes](https://raw.githubusercontent.com/muhanx8-max/cisc7204-semester-project/98fee4704024aff3d52e8aeac15736ca3fd00c0f/outputs/figures/core_02_levels_vs_changes.png)
+### What we found
 
-[Project repository and reproduction instructions](https://github.com/muhanx8-max/cisc7204-semester-project) · [Executed Jupyter notebook](https://github.com/muhanx8-max/cisc7204-semester-project/blob/main/CISC7204_Macao_Trade_Property_Project_English.ipynb) · [Generated findings](https://github.com/muhanx8-max/cisc7204-semester-project/blob/main/outputs/research_conclusions.md) · [Data codebook](https://github.com/muhanx8-max/cisc7204-semester-project/blob/main/CODEBOOK.md)
+The correlation between goods exports and the residential property price index was **+0.652 in log levels** and **−0.007 after first differencing the logged series**. The positive relationship in levels did not persist in quarterly changes.
+
+![Correlation and scatter plot panels comparing trade and residential property price relationships in log levels and quarterly log changes](https://raw.githubusercontent.com/muhanx8-max/cisc7204-semester-project/bea5b50aed43b96b4f04388104b2cd54a80ca643/outputs/figures/core_02_levels_vs_changes.png)
+
+On the 14-quarter holdout, the selected AR(1) model had an **RMSE of 2.336**, compared with **2.589** for the zero-growth baseline. Test R² was **−0.559** relative to the observed test-period mean. The observational data support descriptive associations, and some historical DSEC revision vintages remain unresolved.
+
+![Chronological holdout predictions and model error comparison for residential property price changes](https://raw.githubusercontent.com/muhanx8-max/cisc7204-semester-project/bea5b50aed43b96b4f04388104b2cd54a80ca643/outputs/figures/core_06_temporal_evaluation.png)
+
+### Project files
+
+- [Repository and reproduction instructions](https://github.com/muhanx8-max/cisc7204-semester-project) · [Executed Jupyter notebook](https://github.com/muhanx8-max/cisc7204-semester-project/blob/main/CISC7204_Macao_Trade_Property_Project_English.ipynb)
+- [Primary quarterly dataset (CSV)](https://github.com/muhanx8-max/cisc7204-semester-project/blob/main/data/reference/analysis_hpi.csv) · [Transaction-price sensitivity dataset (CSV)](https://github.com/muhanx8-max/cisc7204-semester-project/blob/main/data/reference/analysis_price.csv)
+- [Data codebook](https://github.com/muhanx8-max/cisc7204-semester-project/blob/main/CODEBOOK.md) · [Source catalogue](https://github.com/muhanx8-max/cisc7204-semester-project/blob/main/outputs/tables/source_catalogue.csv) · [Research findings](https://github.com/muhanx8-max/cisc7204-semester-project/blob/main/outputs/research_conclusions.md) · [Execution summary](https://github.com/muhanx8-max/cisc7204-semester-project/blob/main/outputs/execution_summary.json)
 
 ---
 
 ## Coursework
 
-- [Assignment 01 — modules and project proposal](https://github.com/muhanx8-max/CISC7204-MC647246-2026GitHub/tree/main/cisc7204-Assgn01-2026-MC647246)
-- [Assignment 02 — Data Visualization with Python, modules and pair project proposal](https://github.com/muhanx8-max/CISC7204-MC647246-2026GitHub/tree/main/cisc7204-Assgn02-2026-MC647246)
+- **Assignment 01 — Data analysis and model evaluation.** [Coursework folder](https://github.com/muhanx8-max/CISC7204-MC647246-2026GitHub/tree/main/cisc7204-Assgn01-2026-MC647246) · [Used-car pricing model evaluation notebook](https://github.com/muhanx8-max/CISC7204-MC647246-2026GitHub/blob/main/cisc7204-Assgn01-2026-MC647246/Module%2005/CISC7204%20Assgn01%20Module%2005%20-%20Lab01%20Model%20Evaluation%20and%20Refinement%20-%20Used%20Car%20Pricing.ipynb)
+- **Assignment 02 — Data Visualization with Python.** [Coursework folder](https://github.com/muhanx8-max/CISC7204-MC647246-2026GitHub/tree/main/cisc7204-Assgn02-2026-MC647246) · [Module 02 visualization lab notebook](https://github.com/muhanx8-max/CISC7204-MC647246-2026GitHub/blob/main/cisc7204-Assgn02-2026-MC647246/Module%2002/CISC7204%20Assgn02%20Module%2002%20-%20Lab02%20MC647246%20Xu%20Xiaoyan.ipynb) · [Pair 09 traffic and road conditions notebook](https://github.com/muhanx8-max/CISC7204-MC647246-2026GitHub/blob/main/cisc7204-Assgn02-2026-MC647246/Proposal/CISC7204_Traffic_Road_Condition_Project.ipynb) · [Pair 09 revised proposal (PDF)](https://github.com/muhanx8-max/CISC7204-MC647246-2026GitHub/blob/main/cisc7204-Assgn02-2026-MC647246/Proposal/CISC7204-Assgn02-Pair09-RevisedProjectProposal.pdf)
 
 ---
 
